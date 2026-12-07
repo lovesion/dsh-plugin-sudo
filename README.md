@@ -1,3 +1,5 @@
+[简体中文](README.md) · [English](README.en.md)
+
 # dsh-plugin-sudo
 
 给 [DeepSeek Harness](https://github.com/deepseek-ai) 用的 `sudo_run` 工具插件。
